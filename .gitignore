@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Firebase / Secrets
+CTNibo/GoogleService-Info.plist
+
+# Node / Firebase Functions
+firebase/functions/node_modules/
+firebase/functions/lib/
+firebase/functions/dist-test/
+firebase/.firebase/
+
+# Agent / IDE local folders
+.agents/
+.gemini/

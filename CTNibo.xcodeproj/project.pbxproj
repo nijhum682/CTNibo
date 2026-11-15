@@ -1,0 +1,412 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10F680636AF50C1E5A0C2697 /* CTNiboApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA94D59205FC3D91523AAB06 /* CTNiboApp.swift */; };
+		2C35406CCA7A26F44158BA2B /* BookingCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E67D756C8030F308C6B860E /* BookingCard.swift */; };
+		A27BABCC83FE53DB21F02F0E /* CTNiboLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFF6ABFAAA8208CF8BDEAFA7 /* CTNiboLogoView.swift */; };
+		54C14639A350772D372B9DFF /* CustomButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15493C64457B4DDE14C4184 /* CustomButton.swift */; };
+		16E108F73B51B5F1EC9AC552 /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63CA3E8562B6B5FF3E6EE915 /* CustomTextField.swift */; };
+		F1A4ADC42960A99B44601ADD /* PasswordField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41A18251B055867686BE1114 /* PasswordField.swift */; };
+		14E8116783DC2E6CDD4DE05A /* RoomCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0108C033A55F30F6D963A197 /* RoomCard.swift */; };
+		1FE33CDB31CB4BF85E6A1836 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 380AD8C3F61EC6CA0F1DB0F8 /* Theme.swift */; };
+		A1B2C3D4E5F60123456789AB /* TimeInputRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C2D3E4F5A60123456789AB /* TimeInputRow.swift */; };
+		6468FAD00A465ECC429804A0 /* CTBooking.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D60EB7A241A47714CF8332B /* CTBooking.swift */; };
+		BA4A817D635EC52C8D8978E2 /* ClassBooking.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDC525C9837C85CF5CA78B59 /* ClassBooking.swift */; };
+		C5E5C0C9F25AFF5852ADDBDE /* Room.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1299A873E6B971B474A47432 /* Room.swift */; };
+		4D1F5758699AE73883CFBA42 /* Semester.swift in Sources */ = {isa = PBXBuildFile; fileRef = 663A4E01E290F845462482CF /* Semester.swift */; };
+		04F2EAB1BA29D4246912197C /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9FA70990002ADDF814B5042 /* User.swift */; };
+		543BC721995347F8D5FB24C2 /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A32A9FCFF7F60870979C48C4 /* AuthenticationService.swift */; };
+		CD23BDAD0162F14FF9A98682 /* BookingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE0791280F06D1AACC6736A3 /* BookingService.swift */; };
+		A2DAE323DD6A7B3358DD3029 /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06868C6C42193205FAB3037F /* FirebaseService.swift */; };
+		3A3D78BB52DBCE601BD3347D /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CC21C47295DEB6FFEA2FE7F /* AuthViewModel.swift */; };
+		59EDAB46E78ABC8EB489F41A /* CTBookingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B02E3DD2B9CF8C9343DF0A7 /* CTBookingViewModel.swift */; };
+		40D796E7DC5375F19A6CD96C /* ClassBookingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BD00D652336975557B93674 /* ClassBookingViewModel.swift */; };
+		B4CF4FEC7A9F858D166352EB /* MyBookingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BF043EF200CA5979BE3AA17 /* MyBookingsViewModel.swift */; };
+		8560A624775A0E2E61A35CC1 /* RoomAvailabilityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8FC2DD814F3AA8F25B6AFE6 /* RoomAvailabilityViewModel.swift */; };
+		162D836C7C50E6AD190F4643 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7657EE23CC8EEB739B6ECF6F /* RootView.swift */; };
+		5E63691C83426C792C8C98DD /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84F6D8A3D566683A79367038 /* SignInView.swift */; };
+		6795867981787980C67B73A6 /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EC1E8F24B5A36095E32AEEE /* SignUpView.swift */; };
+		0BE28A1B2A25380D79CBF9B3 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 317BA802DF40F2C9FB121799 /* SplashView.swift */; };
+		E641E5740EAE62CED77FB2AA /* RegularClassBookingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B163586CB925AE184F3E88F3 /* RegularClassBookingView.swift */; };
+		CAABBCEC2E1CB69B6C3EDDEE /* RegularClassConfirmationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCEB6A2E95CD1E6940871B6D /* RegularClassConfirmationView.swift */; };
+		9B49424B8E3586D1733548BA /* CTBookingConfirmationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B289F61342ABCF1BE755DB /* CTBookingConfirmationView.swift */; };
+		71AE2986E6B62D34F32A8549 /* CTBookingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADFFF52EE0ABC1A47B862CCE /* CTBookingView.swift */; };
+		F3EFA01D0E0A63DD94D19789 /* CTDateTimeSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7BB841B062E9A6AFD41254B /* CTDateTimeSelectionView.swift */; };
+		F4A351D462F03443ABA6F62D /* CTRoomSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB7707763D38FFAF2213ADF8 /* CTRoomSelectionView.swift */; };
+		E3E2C5BB9888D7F94CB4F8DB /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83BA3D0C2E0E40AEF1FA6F12 /* DashboardView.swift */; };
+		A292DF263EA695A57869A4B3 /* BookingDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 582AAB5D7C803B928E821991 /* BookingDetailsView.swift */; };
+		312C5546B9F6D17086DFB401 /* MyBookingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0892E4315AFC6D42B004FE80 /* MyBookingsView.swift */; };
+		A189F4917E209F63C52629E7 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 766127F510DB9F2771DCBE72 /* ProfileView.swift */; };
+		8C86D31784A0B9E413349AD3 /* RoomAvailabilityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8534152BFC9A8C4F8DF1D8E /* RoomAvailabilityView.swift */; };
+		A6070B9CF28E71610AA267AE /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 59DAA59D477A91E75E0468AF /* Assets.xcassets */; };
+		A258233BB6913D433F1B9C9B /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 5A4DE4C130D9B43143B320E1 /* GoogleService-Info.plist */; };
+		CDC7F09B7DDF0AD0813772E8 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = E6A652458BAB2BCBBC8241F2 /* FirebaseAuth */; };
+		01C027EF6B777822A38B5352 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 2A16198B8A3F91EB503F355C /* FirebaseFirestore */; };
+		8C57937EE65FCC43C0D7968F /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = 1637BF638A7D85B7EDE94FCD /* FirebaseFunctions */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8476E3C86502BDC221511902 /* CTNibo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CTNibo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA94D59205FC3D91523AAB06 /* CTNiboApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CTNiboApp.swift"; sourceTree = "<group>"; };
+		9E67D756C8030F308C6B860E /* BookingCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/BookingCard.swift"; sourceTree = "<group>"; };
+		AFF6ABFAAA8208CF8BDEAFA7 /* CTNiboLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/CTNiboLogoView.swift"; sourceTree = "<group>"; };
+		F15493C64457B4DDE14C4184 /* CustomButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/CustomButton.swift"; sourceTree = "<group>"; };
+		63CA3E8562B6B5FF3E6EE915 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/CustomTextField.swift"; sourceTree = "<group>"; };
+		41A18251B055867686BE1114 /* PasswordField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/PasswordField.swift"; sourceTree = "<group>"; };
+		0108C033A55F30F6D963A197 /* RoomCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/RoomCard.swift"; sourceTree = "<group>"; };
+		380AD8C3F61EC6CA0F1DB0F8 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/Theme.swift"; sourceTree = "<group>"; };
+		B1C2D3E4F5A60123456789AB /* TimeInputRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Components/TimeInputRow.swift"; sourceTree = "<group>"; };
+		6D60EB7A241A47714CF8332B /* CTBooking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/CTBooking.swift"; sourceTree = "<group>"; };
+		EDC525C9837C85CF5CA78B59 /* ClassBooking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/ClassBooking.swift"; sourceTree = "<group>"; };
+		1299A873E6B971B474A47432 /* Room.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Room.swift"; sourceTree = "<group>"; };
+		663A4E01E290F845462482CF /* Semester.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Semester.swift"; sourceTree = "<group>"; };
+		F9FA70990002ADDF814B5042 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/User.swift"; sourceTree = "<group>"; };
+		A32A9FCFF7F60870979C48C4 /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/AuthenticationService.swift"; sourceTree = "<group>"; };
+		DE0791280F06D1AACC6736A3 /* BookingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/BookingService.swift"; sourceTree = "<group>"; };
+		06868C6C42193205FAB3037F /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/FirebaseService.swift"; sourceTree = "<group>"; };
+		5CC21C47295DEB6FFEA2FE7F /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewModels/AuthViewModel.swift"; sourceTree = "<group>"; };
+		2B02E3DD2B9CF8C9343DF0A7 /* CTBookingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewModels/CTBookingViewModel.swift"; sourceTree = "<group>"; };
+		6BD00D652336975557B93674 /* ClassBookingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewModels/ClassBookingViewModel.swift"; sourceTree = "<group>"; };
+		4BF043EF200CA5979BE3AA17 /* MyBookingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewModels/MyBookingsViewModel.swift"; sourceTree = "<group>"; };
+		A8FC2DD814F3AA8F25B6AFE6 /* RoomAvailabilityViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ViewModels/RoomAvailabilityViewModel.swift"; sourceTree = "<group>"; };
+		7657EE23CC8EEB739B6ECF6F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/RootView.swift"; sourceTree = "<group>"; };
+		84F6D8A3D566683A79367038 /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Authentication/SignInView.swift"; sourceTree = "<group>"; };
+		4EC1E8F24B5A36095E32AEEE /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Authentication/SignUpView.swift"; sourceTree = "<group>"; };
+		317BA802DF40F2C9FB121799 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Authentication/SplashView.swift"; sourceTree = "<group>"; };
+		B163586CB925AE184F3E88F3 /* RegularClassBookingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ClassBooking/RegularClassBookingView.swift"; sourceTree = "<group>"; };
+		CCEB6A2E95CD1E6940871B6D /* RegularClassConfirmationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ClassBooking/RegularClassConfirmationView.swift"; sourceTree = "<group>"; };
+		C1B289F61342ABCF1BE755DB /* CTBookingConfirmationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/CTBooking/CTBookingConfirmationView.swift"; sourceTree = "<group>"; };
+		ADFFF52EE0ABC1A47B862CCE /* CTBookingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/CTBooking/CTBookingView.swift"; sourceTree = "<group>"; };
+		E7BB841B062E9A6AFD41254B /* CTDateTimeSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/CTBooking/CTDateTimeSelectionView.swift"; sourceTree = "<group>"; };
+		DB7707763D38FFAF2213ADF8 /* CTRoomSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/CTBooking/CTRoomSelectionView.swift"; sourceTree = "<group>"; };
+		83BA3D0C2E0E40AEF1FA6F12 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Dashboard/DashboardView.swift"; sourceTree = "<group>"; };
+		582AAB5D7C803B928E821991 /* BookingDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/MyBookings/BookingDetailsView.swift"; sourceTree = "<group>"; };
+		0892E4315AFC6D42B004FE80 /* MyBookingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/MyBookings/MyBookingsView.swift"; sourceTree = "<group>"; };
+		766127F510DB9F2771DCBE72 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Profile/ProfileView.swift"; sourceTree = "<group>"; };
+		A8534152BFC9A8C4F8DF1D8E /* RoomAvailabilityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/RoomAvailability/RoomAvailabilityView.swift"; sourceTree = "<group>"; };
+		59DAA59D477A91E75E0468AF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5A4DE4C130D9B43143B320E1 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		804DB52E2955449D2F091C7E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CDC7F09B7DDF0AD0813772E8 /* FirebaseAuth in Frameworks */,
+				01C027EF6B777822A38B5352 /* FirebaseFirestore in Frameworks */,
+				8C57937EE65FCC43C0D7968F /* FirebaseFunctions in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B9340614599AB78F485950C7 = {
+			isa = PBXGroup;
+			children = (
+				43C8439A98E0E4D52F011C94 /* CTNibo */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		43C8439A98E0E4D52F011C94 /* CTNibo */ = {
+			isa = PBXGroup;
+			children = (
+				BA94D59205FC3D91523AAB06 /* CTNiboApp.swift */,
+				9E67D756C8030F308C6B860E /* Components/BookingCard.swift */,
+				AFF6ABFAAA8208CF8BDEAFA7 /* Components/CTNiboLogoView.swift */,
+				F15493C64457B4DDE14C4184 /* Components/CustomButton.swift */,
+				63CA3E8562B6B5FF3E6EE915 /* Components/CustomTextField.swift */,
+				41A18251B055867686BE1114 /* Components/PasswordField.swift */,
+				0108C033A55F30F6D963A197 /* Components/RoomCard.swift */,
+				380AD8C3F61EC6CA0F1DB0F8 /* Components/Theme.swift */,
+				B1C2D3E4F5A60123456789AB /* Components/TimeInputRow.swift */,
+				6D60EB7A241A47714CF8332B /* Models/CTBooking.swift */,
+				EDC525C9837C85CF5CA78B59 /* Models/ClassBooking.swift */,
+				1299A873E6B971B474A47432 /* Models/Room.swift */,
+				663A4E01E290F845462482CF /* Models/Semester.swift */,
+				F9FA70990002ADDF814B5042 /* Models/User.swift */,
+				A32A9FCFF7F60870979C48C4 /* Services/AuthenticationService.swift */,
+				DE0791280F06D1AACC6736A3 /* Services/BookingService.swift */,
+				06868C6C42193205FAB3037F /* Services/FirebaseService.swift */,
+				5CC21C47295DEB6FFEA2FE7F /* ViewModels/AuthViewModel.swift */,
+				2B02E3DD2B9CF8C9343DF0A7 /* ViewModels/CTBookingViewModel.swift */,
+				6BD00D652336975557B93674 /* ViewModels/ClassBookingViewModel.swift */,
+				4BF043EF200CA5979BE3AA17 /* ViewModels/MyBookingsViewModel.swift */,
+				A8FC2DD814F3AA8F25B6AFE6 /* ViewModels/RoomAvailabilityViewModel.swift */,
+				7657EE23CC8EEB739B6ECF6F /* Views/RootView.swift */,
+				84F6D8A3D566683A79367038 /* Views/Authentication/SignInView.swift */,
+				4EC1E8F24B5A36095E32AEEE /* Views/Authentication/SignUpView.swift */,
+				317BA802DF40F2C9FB121799 /* Views/Authentication/SplashView.swift */,
+				B163586CB925AE184F3E88F3 /* Views/ClassBooking/RegularClassBookingView.swift */,
+				CCEB6A2E95CD1E6940871B6D /* Views/ClassBooking/RegularClassConfirmationView.swift */,
+				C1B289F61342ABCF1BE755DB /* Views/CTBooking/CTBookingConfirmationView.swift */,
+				ADFFF52EE0ABC1A47B862CCE /* Views/CTBooking/CTBookingView.swift */,
+				E7BB841B062E9A6AFD41254B /* Views/CTBooking/CTDateTimeSelectionView.swift */,
+				DB7707763D38FFAF2213ADF8 /* Views/CTBooking/CTRoomSelectionView.swift */,
+				83BA3D0C2E0E40AEF1FA6F12 /* Views/Dashboard/DashboardView.swift */,
+				582AAB5D7C803B928E821991 /* Views/MyBookings/BookingDetailsView.swift */,
+				0892E4315AFC6D42B004FE80 /* Views/MyBookings/MyBookingsView.swift */,
+				766127F510DB9F2771DCBE72 /* Views/Profile/ProfileView.swift */,
+				A8534152BFC9A8C4F8DF1D8E /* Views/RoomAvailability/RoomAvailabilityView.swift */,
+				59DAA59D477A91E75E0468AF /* Assets.xcassets */,
+				5A4DE4C130D9B43143B320E1 /* GoogleService-Info.plist */,
+			);
+			path = CTNibo;
+			sourceTree = "<group>";
+		};
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8476E3C86502BDC221511902 /* CTNibo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		62F9A1641CB0BC9AAEC89D48 /* CTNibo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2F62AAE534BA46EC59716F3 /* Build configuration list for PBXNativeTarget "CTNibo" */;
+			buildPhases = (
+				D8E2B34C6803A5DAEDA2CB7E /* Sources */,
+				804DB52E2955449D2F091C7E /* Frameworks */,
+				00513FA0CE487262D0410603 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CTNibo;
+			packageProductDependencies = (
+				E6A652458BAB2BCBBC8241F2 /* FirebaseAuth */,
+				2A16198B8A3F91EB503F355C /* FirebaseFirestore */,
+				1637BF638A7D85B7EDE94FCD /* FirebaseFunctions */,
+			);
+			productName = CTNibo;
+			productReference = 8476E3C86502BDC221511902 /* CTNibo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B6A0E1209BCAF9EC7C056477 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "CTNibo" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B9340614599AB78F485950C7;
+			packageReferences = (
+				BB44F924F22936B812BE75F7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				62F9A1641CB0BC9AAEC89D48 /* CTNibo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00513FA0CE487262D0410603 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6070B9CF28E71610AA267AE /* Assets.xcassets in Resources */,
+				A258233BB6913D433F1B9C9B /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D8E2B34C6803A5DAEDA2CB7E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10F680636AF50C1E5A0C2697 /* CTNiboApp.swift in Sources */,
+				2C35406CCA7A26F44158BA2B /* BookingCard.swift in Sources */,
+				A27BABCC83FE53DB21F02F0E /* CTNiboLogoView.swift in Sources */,
+				54C14639A350772D372B9DFF /* CustomButton.swift in Sources */,
+				16E108F73B51B5F1EC9AC552 /* CustomTextField.swift in Sources */,
+				F1A4ADC42960A99B44601ADD /* PasswordField.swift in Sources */,
+				14E8116783DC2E6CDD4DE05A /* RoomCard.swift in Sources */,
+				1FE33CDB31CB4BF85E6A1836 /* Theme.swift in Sources */,
+				A1B2C3D4E5F60123456789AB /* TimeInputRow.swift in Sources */,
+				6468FAD00A465ECC429804A0 /* CTBooking.swift in Sources */,
+				BA4A817D635EC52C8D8978E2 /* ClassBooking.swift in Sources */,
+				C5E5C0C9F25AFF5852ADDBDE /* Room.swift in Sources */,
+				4D1F5758699AE73883CFBA42 /* Semester.swift in Sources */,
+				04F2EAB1BA29D4246912197C /* User.swift in Sources */,
+				543BC721995347F8D5FB24C2 /* AuthenticationService.swift in Sources */,
+				CD23BDAD0162F14FF9A98682 /* BookingService.swift in Sources */,
+				A2DAE323DD6A7B3358DD3029 /* FirebaseService.swift in Sources */,
+				3A3D78BB52DBCE601BD3347D /* AuthViewModel.swift in Sources */,
+				59EDAB46E78ABC8EB489F41A /* CTBookingViewModel.swift in Sources */,
+				40D796E7DC5375F19A6CD96C /* ClassBookingViewModel.swift in Sources */,
+				B4CF4FEC7A9F858D166352EB /* MyBookingsViewModel.swift in Sources */,
+				8560A624775A0E2E61A35CC1 /* RoomAvailabilityViewModel.swift in Sources */,
+				162D836C7C50E6AD190F4643 /* RootView.swift in Sources */,
+				5E63691C83426C792C8C98DD /* SignInView.swift in Sources */,
+				6795867981787980C67B73A6 /* SignUpView.swift in Sources */,
+				0BE28A1B2A25380D79CBF9B3 /* SplashView.swift in Sources */,
+				E641E5740EAE62CED77FB2AA /* RegularClassBookingView.swift in Sources */,
+				CAABBCEC2E1CB69B6C3EDDEE /* RegularClassConfirmationView.swift in Sources */,
+				9B49424B8E3586D1733548BA /* CTBookingConfirmationView.swift in Sources */,
+				71AE2986E6B62D34F32A8549 /* CTBookingView.swift in Sources */,
+				F3EFA01D0E0A63DD94D19789 /* CTDateTimeSelectionView.swift in Sources */,
+				F4A351D462F03443ABA6F62D /* CTRoomSelectionView.swift in Sources */,
+				E3E2C5BB9888D7F94CB4F8DB /* DashboardView.swift in Sources */,
+				A292DF263EA695A57869A4B3 /* BookingDetailsView.swift in Sources */,
+				312C5546B9F6D17086DFB401 /* MyBookingsView.swift in Sources */,
+				A189F4917E209F63C52629E7 /* ProfileView.swift in Sources */,
+				8C86D31784A0B9E413349AD3 /* RoomAvailabilityView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		06125DCB1954C4F7EEE69894 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AACF5BDB2BC481EB947517D5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E07B8131BAB0D598AD460C2C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = edu.kuet.cse.ctnibo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AB3F0C1C96C3F4D3D4AB9249 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = edu.kuet.cse.ctnibo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "CTNibo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				06125DCB1954C4F7EEE69894 /* Debug */,
+				AACF5BDB2BC481EB947517D5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2F62AAE534BA46EC59716F3 /* Build configuration list for PBXNativeTarget "CTNibo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E07B8131BAB0D598AD460C2C /* Debug */,
+				AB3F0C1C96C3F4D3D4AB9249 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BB44F924F22936B812BE75F7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E6A652458BAB2BCBBC8241F2 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB44F924F22936B812BE75F7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		2A16198B8A3F91EB503F355C /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB44F924F22936B812BE75F7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		1637BF638A7D85B7EDE94FCD /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BB44F924F22936B812BE75F7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B6A0E1209BCAF9EC7C056477 /* Project object */;
+}
