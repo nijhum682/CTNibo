@@ -1,0 +1,166 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function getUserData() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;
+    }
+
+    function isOwner(uid) {
+      return isAuthenticated() && request.auth.uid == uid;
+    }
+
+    function isValidBatch(batch) {
+      return batch in ['2k22', '2k23', '2k24', '2k25'];
+    }
+
+    function isValidRole(role) {
+      return role in ['CR', 'ACR'];
+    }
+
+    function isValidRoomId(roomId) {
+      return roomId in ['B-101', 'B-102', 'B-105', 'B-306', 'B-505', 'B-501', 'B-502', 'D-401', 'D-402'];
+    }
+
+    function isValidDayOfWeek(day) {
+      return day in ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+    }
+
+    // Users collection:
+    // - Authenticated users can read profiles (needed for creator info in My Bookings).
+    // - Users can create their own profile during registration with valid batch/role/username.
+    // - Users can only update their own fullName, never batch, role, rollNumber, username, or uid.
+    match /users/{uid} {
+      allow read: if isAuthenticated();
+      allow create: if isOwner(uid)
+        && request.resource.data.uid == uid
+        && request.resource.data.fullName is string
+        && request.resource.data.fullName.size() >= 1
+        && request.resource.data.username is string
+        && request.resource.data.username.size() >= 3
+        && request.resource.data.rollNumber is string
+        && request.resource.data.rollNumber.size() >= 1
+        && request.resource.data.email is string
+        && request.resource.data.email.size() >= 3
+        && isValidRole(request.resource.data.role)
+        && isValidBatch(request.resource.data.batch)
+        && request.resource.data.createdAt is timestamp;
+      allow update: if isOwner(uid)
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.username == resource.data.username
+        && request.resource.data.rollNumber == resource.data.rollNumber
+        && request.resource.data.role == resource.data.role
+        && request.resource.data.batch == resource.data.batch
+        && request.resource.data.email == resource.data.email
+        && request.resource.data.createdAt == resource.data.createdAt
+        && request.resource.data.fullName is string
+        && request.resource.data.fullName.size() >= 2;
+      allow delete: if false;
+    }
+
+    // Usernames mapping:
+    // - Allow single-document lookup (`get`) for sign-up availability checks and sign-in email resolution.
+    // - Block `list` so the collection cannot be enumerated/scraped.
+    // - Allow creating a new username claim only for the authenticated user's own UID.
+    match /usernames/{usernameKey} {
+      allow get: if true;
+      allow list: if false;
+      allow create: if isAuthenticated()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.usernameKey == usernameKey
+        && request.resource.data.email is string
+        && request.resource.data.email.size() >= 3
+        && request.resource.data.createdAt is timestamp;
+      allow update, delete: if false;
+    }
+
+    // Rooms: readable by authenticated users; allow creating missing supported room docs on initial setup.
+    match /rooms/{roomId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated()
+        && isValidRoomId(roomId)
+        && request.resource.data.roomId == roomId
+        && request.resource.data.roomNumber == roomId
+        && request.resource.data.isActive is bool;
+      allow update, delete: if false;
+    }
+
+    // Semesters: readable by authenticated users; allow creating missing initial semester docs.
+    match /semesters/{semesterId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated()
+        && request.resource.data.semesterId == semesterId
+        && request.resource.data.semesterName is string
+        && request.resource.data.semesterName.size() >= 1
+        && request.resource.data.startDate is timestamp
+        && request.resource.data.endDate is timestamp
+        && request.resource.data.endDate > request.resource.data.startDate
+        && request.resource.data.isActive is bool;
+      allow update, delete: if false;
+    }
+
+    // CT Bookings: readable by authenticated users.
+    // Authenticated users can create active CT bookings for their own batch and cancel them before startAt.
+    match /ctBookings/{bookingId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated()
+        && request.resource.data.bookingId == bookingId
+        && request.resource.data.createdBy == request.auth.uid
+        && request.resource.data.batch == getUserData().batch
+        && isValidBatch(request.resource.data.batch)
+        && request.resource.data.status == 'active'
+        && request.resource.data.roomIds is list
+        && request.resource.data.roomIds.size() > 0
+        && request.resource.data.startAt is timestamp
+        && request.resource.data.endAt is timestamp
+        && request.resource.data.endAt > request.resource.data.startAt
+        && request.resource.data.createdAt is timestamp;
+      allow update: if isAuthenticated()
+        && resource.data.batch == getUserData().batch
+        && resource.data.status == 'active'
+        && request.resource.data.status == 'cancelled'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'cancelledAt', 'cancelledBy'])
+        && request.resource.data.cancelledBy == request.auth.uid
+        && request.resource.data.cancelledAt is timestamp
+        && request.time < resource.data.startAt;
+      allow delete: if false;
+    }
+
+    // Regular Class Bookings: readable by authenticated users.
+    // Authenticated users can create active class bookings for their own batch and cancel them.
+    match /classBookings/{bookingId} {
+      allow read: if isAuthenticated();
+      allow create: if isAuthenticated()
+        && request.resource.data.bookingId == bookingId
+        && request.resource.data.createdBy == request.auth.uid
+        && request.resource.data.batch == getUserData().batch
+        && isValidBatch(request.resource.data.batch)
+        && request.resource.data.status == 'active'
+        && request.resource.data.courseCode is string
+        && request.resource.data.courseCode.size() > 0
+        && request.resource.data.courseName is string
+        && request.resource.data.courseName.size() > 0
+        && request.resource.data.teacherName is string
+        && request.resource.data.teacherName.size() > 0
+        && isValidDayOfWeek(request.resource.data.dayOfWeek)
+        && request.resource.data.startTime is string
+        && request.resource.data.endTime is string
+        && isValidRoomId(request.resource.data.roomId)
+        && request.resource.data.semesterId is string
+        && request.resource.data.semesterId.size() > 0
+        && request.resource.data.createdAt is timestamp;
+      allow update: if isAuthenticated()
+        && resource.data.batch == getUserData().batch
+        && resource.data.status == 'active'
+        && request.resource.data.status == 'cancelled'
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'cancelledAt', 'cancelledBy'])
+        && request.resource.data.cancelledBy == request.auth.uid
+        && request.resource.data.cancelledAt is timestamp;
+      allow delete: if false;
+    }
+  }
+}
